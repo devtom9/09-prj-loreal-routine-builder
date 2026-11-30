@@ -25,3 +25,7 @@ The project demonstrates how artificial intelligence can be integrated into a we
 USER INTERFACE
 <img width="461" height="431" alt="image" src="https://github.com/user-attachments/assets/7ca11fd4-39a9-40f3-8ce7-c518e785ce43" />
 
+CODE SNIPPET
+<img width="375" height="278" alt="image" src="https://github.com/user-attachments/assets/8e49cafe-47d8-421e-81d9-44b28c2d6ea7" />
+
+
