@@ -1,5 +1,6 @@
 # L'Oreal Skincare Routine Chatbot
 Project Overview
+
 The L'Oréal Smart Routine Builder is an AI-powered chatbot designed to help users discover beauty products and build personalized beauty routines. The project aims to simplify the product selection process by providing an interactive and user-friendly experience tailored to individual needs and preferences.
 
 Key Features
