@@ -1,4 +1,22 @@
-# Project 9: L'Oréal Routine Builder
-L’Oréal is expanding what’s possible with AI, and now your chatbot is getting smarter. This week, you’ll upgrade it into a product-aware routine builder. 
+# L'Oreal Skincare Routine Chatbot
+Project Overview
+The L'Oréal Smart Routine Builder is an AI-powered chatbot designed to help users discover beauty products and build personalized beauty routines. The project aims to simplify the product selection process by providing an interactive and user-friendly experience tailored to individual needs and preferences.
 
-Users will be able to browse real L’Oréal brand products, select the ones they want, and generate a personalized routine using AI. They can also ask follow-up questions about their routine—just like chatting with a real advisor.
+Key Features
+-Interactive AI-powered chatbot
+-Personalized beauty routine recommendations
+-Conversational user interface
+-Cloud-based backend integration
+
+Technologies Used
+HTML – Web page structure
+CSS – User interface design and styling
+JavaScript – Application functionality and interactivity
+Cloudflare Workers – Serverless backend and API integration
+AI API – Generation of personalized chatbot responses
+
+Development Process
+The development process involved building an interactive chatbot interface, connecting the application to an AI service, and designing a system that generates relevant beauty recommendations based on user input.
+Cloudflare Workers was used to handle backend communication between the application and the AI service. This approach allowed the frontend and backend to remain separate while supporting a responsive conversational experience.
+
+The project demonstrates how artificial intelligence can be integrated into a web application to address real-world consumer needs. Through this project, I gained practical experience in API integration, frontend development, and AI-powered application development. It also strengthened my understanding of how different technologies work together to deliver a personalized user experience.
