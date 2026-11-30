@@ -21,3 +21,7 @@ The development process involved building an interactive chatbot interface, conn
 Cloudflare Workers was used to handle backend communication between the application and the AI service. This approach allowed the frontend and backend to remain separate while supporting a responsive conversational experience.
 
 The project demonstrates how artificial intelligence can be integrated into a web application to address real-world consumer needs. Through this project, I gained practical experience in API integration, frontend development, and AI-powered application development. It also strengthened my understanding of how different technologies work together to deliver a personalized user experience.
+
+USER INTERFACE
+<img width="461" height="431" alt="image" src="https://github.com/user-attachments/assets/7ca11fd4-39a9-40f3-8ce7-c518e785ce43" />
+
